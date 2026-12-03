@@ -24,5 +24,9 @@ All scanning was done only on systems I own or am explicitly allowed to test
 (my own VM lab and `scanme.nmap.org`, which permits light scanning).
 No unauthorized targets were tested.
 
-## Key Learnings
-- (write 3-4 lines in your own words after finishing the lab)
+## Key Learning
+- Linux permissions, users and groups are the base of system security, and misconfigured SUID files or weak permissions can lead to privilege escalation.
+- Passive recon (WHOIS, DNS records) gathers information without touching the target, while active recon (Nmap) interacts with it directly and needs authorization.
+- Nmap shows open ports and service versions, and Wireshark shows how those scans look at packet level (SYN and RST packets).
+- Burp Suite and OWASP ZAP help find web vulnerabilities like missing security headers, and unencrypted protocols such as HTTP, FTP and Telnet expose data.
+- Always work only inside an authorized scope, like my own isolated lab.
