@@ -1,41 +1,40 @@
 # 04 - Controlled Reconnaissance Lab
 
 ## Lab setup
-- Host: (your laptop OS)
-- Hypervisor: VirtualBox / VMware
-- Attacker VM: Kali Linux (or Ubuntu with tools installed)
-- Target VM: Metasploitable 2 / DVWA / OWASP Juice Shop (Docker)
-- Network: **Host-only adapter** (isolated, no internet exposure)
 
-```
-[Kali VM 192.168.56.10] <---host-only---> [Target VM 192.168.56.101]
-```
+- Host: Android Mobile Phone
+- Environment: Termux
+- Tool Used: Nmap
+- Target: scanme.nmap.org
+- Network: Mobile Data (5G)
 
-Install Juice Shop (optional):
-```bash
-docker run -d -p 3000:3000 bkimminich/juice-shop
-```
+Nmap scanning was performed using Termux on an Android device.
 
-## Scope & rules
-- In scope: my own VMs only (192.168.56.0/24); `scanme.nmap.org` for light Nmap tests
-- Out of scope: everything else
+## Scope & Rules
 
-## Tasks performed (tick after doing)
-- [ ] 1. Host discovery: `nmap -sn 192.168.56.0/24` -> `logs/01-host-discovery.txt`
-- [ ] 2. Full port scan: `nmap -p- -sV <target>` -> `logs/02-port-scan.txt`
-- [ ] 3. OS/aggressive scan: `nmap -A <target>` -> `logs/03-aggressive.txt`
-- [ ] 4. Wireshark capture of the scan -> `screenshots/wireshark-scan.png`
-- [ ] 5. Burp: intercepted a login request -> `screenshots/burp-intercept.png`
-- [ ] 6. ZAP automated scan report -> `screenshots/zap-alerts.png`
-- [ ] 7. WHOIS/DNS lookup for `scanme.nmap.org` -> `logs/04-dns.txt`
+- In scope: scanme.nmap.org (authorized Nmap test server).
+- Only permitted Nmap testing was performed.
+- Out of scope: All other systems.
 
-## Findings (replace with YOUR real results)
+## Tasks Performed
+
+- [x] Nmap scan using Termux on Android.
+- [x] Identified open TCP ports and running services.
+- [x] Saved Nmap scan output in "logs/nmap-scan.txt".
+- [ ] Wireshark capture (Not performed).
+- [ ] Burp Suite testing (Not performed).
+- [ ] OWASP ZAP scan (Not performed).
+
+## Findings
+
 | # | Finding | Evidence | Risk | Mitigation |
-|---|---------|----------|------|------------|
-| 1 | e.g., FTP (21) open with outdated version | nmap output | High | Disable/upgrade, use SFTP |
-| 2 | e.g., Telnet (23) open | nmap output | High | Disable, use SSH |
-| 3 | e.g., Missing security headers (ZAP) | ZAP alert | Medium | Add CSP, X-Frame-Options |
-| 4 | e.g., HTTP traffic visible in plain text | Wireshark | Medium | Enforce HTTPS |
+|---|---|---|---|---|
+| 1 | SSH (22/tcp) is open | Nmap output | Not assessed | Review service exposure |
+| 2 | HTTP (80/tcp) is open | Nmap output | Not assessed | Review service configuration |
+| 3 | Nping-echo (9929/tcp) is open | Nmap output | Not assessed | Review service necessity |
 
 ## Conclusion
-(2-3 lines: what you learned, what was most interesting, how defenders can reduce exposure)
+
+I learned how to use Nmap through Termux on an Android device.
+I identified open ports and running services.
+This lab helped me understand basic network reconnaissance.
