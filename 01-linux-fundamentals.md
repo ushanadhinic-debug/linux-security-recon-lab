@@ -46,7 +46,3 @@ ss -tulnp            # listening ports
 - Firewall: `sudo ufw enable`, `sudo ufw allow 22/tcp`, `sudo ufw status`
 - SSH hardening: disable root login, use key-based auth (`/etc/ssh/sshd_config`)
 - Check logins: `last`, `lastb`, `/var/log/auth.log`
-
-## Practice log (fill in)
-- [ ] Created test user and changed permissions - screenshot: `screenshots/01-permissions.png`
-- [ ] Listed running processes and open ports - screenshot: `screenshots/01-processes.png`
