@@ -1,16 +1,16 @@
 🚀 Module 02 Completed: Linux, Security Tools & Reconnaissance!
 
-As part of my Security & Ethical Hacking internship at **Codomax Digital Solutions**, I just finished Module 02 and built a controlled reconnaissance lab.
+As part of my Security & Ethical Hacking internship at Codomax Digital Solutions, I worked through Module 02 and ran my first hands-on reconnaissance scan.
 
-🔹 Linux fundamentals: permissions, users, groups, processes & hardening
+🔹 Linux fundamentals: permissions, users, groups, processes and hardening
 🔹 Passive vs active recon and DNS/domain information gathering
-🔹 Hands-on with Nmap, Wireshark, Burp Suite & OWASP ZAP
-🔹 Documented findings with risk levels and mitigations
+🔹 Hands-on Nmap service scan (on scanme.nmap.org, which permits it) to identify open ports and services
+🔹 Studied Wireshark, Burp Suite and OWASP ZAP concepts and documented findings
 
-💡 Biggest takeaway: seeing how an Nmap scan looks at packet level in Wireshark made network security much clearer. And always, always work only within an authorized scope!
+💡 Biggest takeaway: an Nmap scan can reveal open ports and service versions in under a minute, so always work only within an authorized scope!
 
-📂 GitHub repo: <PASTE YOUR REPO LINK>
+📂 GitHub repo: https://github.com/ushanadhinic-debug/linux-security-recon-lab
 
-Thank you @Codomax Digital Solutions for the learning opportunity!
+Thank you Codomax Digital Solutions for the learning opportunity!
 
-#CodomaxDigitalSolutions #CyberSecurity #EthicalHacking #Linux #Nmap #Wireshark #BurpSuite #OWASPZAP #Internship #LearningInPublic
+#Cybersecurity #EthicalHacking #Nmap #Linux #Internship
