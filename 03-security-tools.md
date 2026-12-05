@@ -17,7 +17,7 @@ Port states: open / closed / filtered.
   - `tcp.port == 80`, `http`, `dns`, `icmp`
   - `tcp.flags.syn == 1 && tcp.flags.ack == 0` (SYN scan packets)
 - Follow TCP stream: right-click packet -> Follow -> TCP Stream
-- Observation: capture an Nmap scan in Wireshark and see SYN packets / RST replies.
+- What to observe: capture an Nmap scan in Wireshark and see SYN packets / RST replies.
 - Lesson: unencrypted HTTP/FTP/Telnet exposes credentials; use HTTPS/SSH.
 
 ## Burp Suite (Community)
