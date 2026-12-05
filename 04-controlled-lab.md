@@ -31,7 +31,7 @@ Nmap scanning was performed using Termux on an Android device.
 |---|---|---|---|---|
 | 1 | SSH (22/tcp) is open | Nmap output | Not assessed | Review service exposure |
 | 2 | HTTP (80/tcp) is open | Nmap output | Not assessed | Review service configuration |
-| 3 | Nping-echo (9929/tcp) is open | Nmap output | Not assessed | Review service necessity |
+| 3 | Nping-echo (9929/tcp) is open | Nmap output | Low/Medium/Low | Review service necessity |
 
 ## Conclusion
 
