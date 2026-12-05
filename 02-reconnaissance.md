@@ -31,7 +31,7 @@ Subdomain discovery (passive): crt.sh, `theHarvester -d example.com -b duckduckg
 - Banner grabbing: `nc -v <target> 80`
 - Web: `curl -I http://<target>`
 
-## Recon workflow I followed
+## Standard Recon workflow
 1. Define scope (only my lab / authorized targets)
 2. Passive info gathering (WHOIS/DNS)
 3. Host discovery -> port scan -> service detection
